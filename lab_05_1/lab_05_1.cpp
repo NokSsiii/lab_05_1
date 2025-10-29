@@ -3,7 +3,7 @@
 #include <cmath>
 using namespace std;
 
-double h(const double x, const double y, const double z); // прототип
+double h(const double x, const double y, const double z);
 
 int main()
 {
@@ -20,7 +20,7 @@ int main()
     return 0;
 }
 
-double h(const double x, const double y, const double z) // визначення
+double h(const double x, const double y, const double z)
 {
     return (x + y + z) / (x * x + y * y);
 }
